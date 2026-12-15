@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mastersel-import version="1.0" language="EN" currency="EUR">
+  <generated-at>2026-02-25T10:00:00Z</generated-at>
+
+  <products>
+    <!-- Product with NO variations (still use one <variant>) -->
+    <product>
+      <id>1001</id>
+      <title>Apple Cinema 30"</title>
+      <description><![CDATA[Large display monitor with premium panel.]]></description>
+      <status>active</status>
+
+      <category>
+        <id>110</id>
+        <name>Monitors</name>
+        <path>Electronics > Monitors</path>
+      </category>
+
+      <images>
+        <url>https://example.com/images/apple-cinema-30-main.jpg</url>
+        <url>https://example.com/images/apple-cinema-30-side.jpg</url>
+      </images>
+
+      <properties>
+        <property>
+          <key>brand</key>
+          <value>Apple</value>
+        </property>
+        <property>
+          <key>color</key>
+          <value>Silver</value>
+        </property>
+        <property>
+          <key>resolution</key>
+          <value>2560x1600</value>
+        </property>
+      </properties>
+
+      <variants>
+        <variant>
+          <id>1001-default</id>
+          <variant-title>Default</variant-title>
+          <sku>APPLE-CINEMA-30</sku>
+          <ean>1234567890123</ean>
+          <price>1099.99</price>
+          <modified-price>999.99</modified-price>
+          <stock>12</stock>
+          <weight unit="kg">12.5</weight>
+          <length unit="cm">70</length>
+          <width unit="cm">25</width>
+          <height unit="cm">55</height>
+        </variant>
+      </variants>
+    </product>
+
+    <!-- Product with 3 variations -->
+    <product>
+      <id>3510</id>
+      <title>Dekoratyvinis Sviestuvas</title>
+      <description><![CDATA[Decorative standing lamp with 3 size variants.]]></description>
+      <status>active</status>
+      <!-- Optional: overrides category preparation time for every variant -->
+      <preparation-hours>120</preparation-hours>
+
+      <category>
+        <id>38335</id>
+        <name>Standing Lamps</name>
+        <path>Home and Garden / Lighting / Interior Lighting / Standing Lamps</path>
+      </category>
+
+      <images>
+        <url>https://example.com/lamps/main.jpg</url>
+      </images>
+
+      <properties>
+        <property>
+          <key>brand</key>
+          <value>Lumena</value>
+        </property>
+        <property>
+          <key>pa_size</key>
+          <value>80 cm, 90 cm, 100 cm</value>
+        </property>
+      </properties>
+
+      <variants>
+        <variant>
+          <id>3510-80</id>
+          <variant-title>80 cm</variant-title>
+          <sku>dek_sviest2</sku>
+          <ean>4779062810839</ean>
+          <price>159.99</price>
+          <modified-price>139.99</modified-price>
+          <stock>7</stock>
+          <weight unit="kg">2.0</weight>
+          <length unit="cm">30</length>
+          <width unit="cm">30</width>
+          <height unit="cm">80</height>
+          <properties>
+            <property>
+              <key>pa_size</key>
+              <value>80 cm</value>
+            </property>
+          </properties>
+        </variant>
+        <variant>
+          <id>3510-90</id>
+          <variant-title>90 cm</variant-title>
+          <sku>dek_sviest1</sku>
+          <ean>4779062810846</ean>
+          <price>169.99</price>
+          <modified-price>149.99</modified-price>
+          <stock>5</stock>
+          <weight unit="kg">2.5</weight>
+          <length unit="cm">33</length>
+          <width unit="cm">33</width>
+          <height unit="cm">90</height>
+          <properties>
+            <property>
+              <key>pa_size</key>
+              <value>90 cm</value>
+            </property>
+          </properties>
+        </variant>
+        <variant>
+          <id>3510-100</id>
+          <variant-title>100 cm</variant-title>
+          <sku>dek_sviest3</sku>
+          <ean>4779062810822</ean>
+          <price>179.99</price>
+          <modified-price>159.99</modified-price>
+          <stock>3</stock>
+          <weight unit="kg">3.0</weight>
+          <length unit="cm">35</length>
+          <width unit="cm">35</width>
+          <height unit="cm">100</height>
+          <properties>
+            <property>
+              <key>pa_size</key>
+              <value>100 cm</value>
+            </property>
+          </properties>
+        </variant>
+      </variants>
+    </product>
+  </products>
+</mastersel-import>
