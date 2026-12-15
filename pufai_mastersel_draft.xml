@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mastersel-import version="1.0" language="LT" currency="EUR">
+  <generated-at>2026-12-15T00:00:00Z</generated-at>
+  <products>
+    <product>
+      <id>pufas-renes-09</id>
+      <title>Pufas RM FURNITURE DESIGN STUDIO "Balionėlis" – RENES-09</title>
+      <description><![CDATA[Minkštas pufas, skirtas sėdėjimui ir interjero dekoravimui.]]></description>
+      <status>active</status>
+      <category><id>1</id><name>Pufai</name><path>Baldai / Pufai</path></category>
+      <images><url>https://drive.google.com/uc?export=download&amp;id=1AwjQsD8cQTvE4cmjgd-PC-upMINd8XM6</url></images>
+      <properties><property><key>brand</key><value>RM FURNITURE DESIGN STUDIO</value></property><property><key>variant</key><value>RENES-09</value></property></properties>
+      <variants><variant><id>4777000068007</id><variant-title>RENES-09</variant-title><sku>RENES-09</sku><ean>4777000068007</ean><price>200.00</price><stock>10</stock><weight unit="kg">8</weight><length unit="cm">42</length><width unit="cm">49</width><height unit="cm">49</height></variant></variants>
+    </product>
+    <product>
+      <id>pufas-mirtillo-a-60</id>
+      <title>Pufas RM FURNITURE DESIGN STUDIO "Balionėlis" – MIRTILLO_A_60</title>
+      <description><![CDATA[Minkštas pufas, skirtas sėdėjimui ir interjero dekoravimui.]]></description>
+      <status>active</status>
+      <category><id>1</id><name>Pufai</name><path>Baldai / Pufai</path></category>
+      <images><url>https://drive.google.com/uc?export=download&amp;id=1O3RMBUemx7NllgQpID3o2n6_Ggvwhp3x</url></images>
+      <properties><property><key>brand</key><value>RM FURNITURE DESIGN STUDIO</value></property><property><key>variant</key><value>MIRTILLO_A_60</value></property></properties>
+      <variants><variant><id>4777000068014</id><variant-title>MIRTILLO_A_60</variant-title><sku>MIRTILLO_A_60</sku><ean>4777000068014</ean><price>200.00</price><stock>10</stock><weight unit="kg">8</weight><length unit="cm">42</length><width unit="cm">49</width><height unit="cm">49</height></variant></variants>
+    </product>
+    <product>
+      <id>pufas-rigatto-02</id>
+      <title>Pufas RM FURNITURE DESIGN STUDIO "Balionėlis" – RIGATTO-02</title>
+      <description><![CDATA[Minkštas pufas, skirtas sėdėjimui ir interjero dekoravimui.]]></description>
+      <status>active</status>
+      <category><id>1</id><name>Pufai</name><path>Baldai / Pufai</path></category>
+      <images><url>https://drive.google.com/uc?export=download&amp;id=1na4EnOv_VlC8Z8w4ohWB-_JCH4pAwFlD</url></images>
+      <properties><property><key>brand</key><value>RM FURNITURE DESIGN STUDIO</value></property><property><key>variant</key><value>RIGATTO-02</value></property></properties>
+      <variants><variant><id>4777000068021</id><variant-title>RIGATTO-02</variant-title><sku>RIGATTO-02</sku><ean>4777000068021</ean><price>200.00</price><stock>10</stock><weight unit="kg">8</weight><length unit="cm">42</length><width unit="cm">49</width><height unit="cm">49</height></variant></variants>
+    </product>
+    <product>
+      <id>pufas-bella-80</id>
+      <title>Pufas RM FURNITURE DESIGN STUDIO "Balionėlis" – BELLA-80</title>
+      <description><![CDATA[Minkštas pufas, skirtas sėdėjimui ir interjero dekoravimui.]]></description>
+      <status>active</status>
+      <category><id>1</id><name>Pufai</name><path>Baldai / Pufai</path></category>
+      <images><url>https://drive.google.com/uc?export=download&amp;id=1mt5nWHl-YwzMuuaLk02ZQEzPsd_XcPLi</url></images>
+      <properties><property><key>brand</key><value>RM FURNITURE DESIGN STUDIO</value></property><property><key>variant</key><value>BELLA-80</value></property></properties>
+      <variants><variant><id>4777000068038</id><variant-title>BELLA-80</variant-title><sku>BELLA-80</sku><ean>4777000068038</ean><price>200.00</price><stock>10</stock><weight unit="kg">8</weight><length unit="cm">42</length><width unit="cm">49</width><height unit="cm">49</height></variant></variants>
+    </product>
+    <product>
+      <id>pufas-perla-35</id>
+      <title>Pufas RM FURNITURE DESIGN STUDIO "Balionėlis" – PERLA_35</title>
+      <description><![CDATA[Minkštas pufas, skirtas sėdėjimui ir interjero dekoravimui.]]></description>
+      <status>active</status>
+      <category><id>1</id><name>Pufai</name><path>Baldai / Pufai</path></category>
+      <images><url>https://drive.google.com/uc?export=download&amp;id=1UvJEExf7_r2Wk1NXfdmYUoq-r_8032ET</url></images>
+      <properties><property><key>brand</key><value>RM FURNITURE DESIGN STUDIO</value></property><property><key>variant</key><value>PERLA_35</value></property></properties>
+      <variants><variant><id>4777000068045</id><variant-title>PERLA_35</variant-title><sku>PERLA_35</sku><ean>4777000068045</ean><price>200.00</price><stock>10</stock><weight unit="kg">8</weight><length unit="cm">42</length><width unit="cm">49</width><height unit="cm">49</height></variant></variants>
+    </product>
+    <product>
+      <id>pufas-flamingo</id>
+      <title>Pufas RM FURNITURE DESIGN STUDIO "Balionėlis" – FLAMINGO</title>
+      <description><![CDATA[Minkštas pufas, skirtas sėdėjimui ir interjero dekoravimui.]]></description>
+      <status>active</status>
+      <category><id>1</id><name>Pufai</name><path>Baldai / Pufai</path></category>
+      <images><url>https://drive.google.com/uc?export=download&amp;id=1sXibaTF3-tisiz4QPxudFI3N8QQ4k4fm</url></images>
+      <properties><property><key>brand</key><value>RM FURNITURE DESIGN STUDIO</value></property><property><key>variant</key><value>FLAMINGO</value></property></properties>
+      <variants><variant><id>4777000068052</id><variant-title>FLAMINGO</variant-title><sku>FLAMINGO</sku><ean>4777000068052</ean><price>200.00</price><stock>10</stock><weight unit="kg">8</weight><length unit="cm">42</length><width unit="cm">49</width><height unit="cm">49</height></variant></variants>
+    </product>
+    <product>
+      <id>pufas-ramune</id>
+      <title>Pufas RM FURNITURE DESIGN STUDIO "Balionėlis" – RAMUNĖ</title>
+      <description><![CDATA[Minkštas pufas, skirtas sėdėjimui ir interjero dekoravimui.]]></description>
+      <status>active</status>
+      <category><id>1</id><name>Pufai</name><path>Baldai / Pufai</path></category>
+      <images><url>https://drive.google.com/uc?export=download&amp;id=1GMvbN-TEbfrKzVi8EKaoewPvnelnNkCh</url></images>
+      <properties><property><key>brand</key><value>RM FURNITURE DESIGN STUDIO</value></property><property><key>variant</key><value>RAMUNĖ</value></property></properties>
+      <variants><variant><id>4777000068069</id><variant-title>RAMUNĖ</variant-title><sku>RAMUNE</sku><ean>4777000068069</ean><price>200.00</price><stock>10</stock><weight unit="kg">8</weight><length unit="cm">42</length><width unit="cm">49</width><height unit="cm">49</height></variant></variants>
+    </product>
+    <product>
+      <id>pufas-drugelis</id>
+      <title>Pufas RM FURNITURE DESIGN STUDIO "Balionėlis" – DRUGELIS</title>
+      <description><![CDATA[Minkštas pufas, skirtas sėdėjimui ir interjero dekoravimui.]]></description>
+      <status>active</status>
+      <category><id>1</id><name>Pufai</name><path>Baldai / Pufai</path></category>
+      <images><url>https://drive.google.com/uc?export=download&amp;id=1LEO00NLarSvDuEo20b_uAUjeirPE6oln</url></images>
+      <properties><property><key>brand</key><value>RM FURNITURE DESIGN STUDIO</value></property><property><key>variant</key><value>DRUGELIS</value></property></properties>
+      <variants><variant><id>4777000068076</id><variant-title>DRUGELIS</variant-title><sku>DRUGELIS</sku><ean>4777000068076</ean><price>200.00</price><stock>10</stock><weight unit="kg">8</weight><length unit="cm">42</length><width unit="cm">49</width><height unit="cm">49</height></variant></variants>
+    </product>
+  </products>
+</mastersel-import>
